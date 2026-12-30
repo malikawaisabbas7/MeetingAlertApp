@@ -8,14 +8,7 @@
 &#x20; A native Android meeting alert application built with Kotlin, Jetpack Compose, Firebase, Room Database, and MVVM Clean Architecture.
 </p>
 
-<p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android\&logoColor=white)" alt="Android" />
-&#x20; <img src="[https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white](https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin\&logoColor=white)" alt="Kotlin" />
-&#x20; <img src="[https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white](https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose\&logoColor=white)" alt="Jetpack Compose" />
-&#x20; <img src="[https://img.shields.io/badge/Architecture-MVVM%20%2B%20Clean%20Architecture-blue](https://img.shields.io/badge/Architecture-MVVM%20%2B%20Clean%20Architecture-blue)" alt="Architecture" />
-&#x20; <img src="[https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase&logoColor=black](https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase\&logoColor=black)" alt="Firebase" />
-&#x20; <img src="[https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange)" alt="Development status" />
-</p>
+<p align="center">   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Android" />   <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin" />   <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />   <img src="https://img.shields.io/badge/Architecture-MVVM%20%2B%20Clean%20Architecture-blue" alt="Architecture" />   <img src="https://img.shields.io/badge/Backend-Firebase-FFCA28?logo=firebase&logoColor=black" alt="Firebase" />   <img src="https://img.shields.io/badge/Status-In%20Development-orange" alt="Development status" /> </p>
 
 ---
 

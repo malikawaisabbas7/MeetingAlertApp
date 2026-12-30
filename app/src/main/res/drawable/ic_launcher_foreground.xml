@@ -1,0 +1,29 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer awareness pulse ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6366F1"
+        android:strokeAlpha="0.35"
+        android:strokeWidth="2.5"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+    <!-- Inner detection arc -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#8B5CF6"
+        android:strokeAlpha="0.75"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M31,42 A26,26 0 0,1 77,42" />
+    <!-- Stylized meeting speech/signal container -->
+    <path
+        android:fillColor="#6366F1"
+        android:pathData="M34,40 C34,35.6 37.6,32 42,32 L66,32 C70.4,32 74,35.6 74,40 L74,58 C74,62.4 70.4,66 66,66 L52,66 L42,74 L42,66 C37.6,66 34,62.4 34,58 Z" />
+    <!-- Intelligent signal spark inside -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,39 L57,47 L65,50 L57,53 L54,61 L51,53 L43,50 L51,47 Z" />
+</vector>

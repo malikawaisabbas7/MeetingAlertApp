@@ -1,0 +1,47 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+app/build/
+app/google-services.json
+*.jks
+*.keystore
+
+# Additional generated files and secrets
+**/build/
+**/.gradle/
+**/node_modules/
+*.log
+firebase-debug.log
+ui-debug.log
+
+# Firebase configuration and credentials
+**/google-services.json
+*service-account*.json
+*serviceAccount*.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Signing credentials
+keystore.properties
+
+# Node.js dependencies
+**/node_modules/
+
+
+# Local Android and Firebase files
+**/.kotlin/
+**/google-services.json
+*.log
+
+# Generated Firebase Functions output
+functions/dist/
+

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Meeting Alert</string>
+    <string name="channel_alerts_critical_name">Critical Meeting Alerts</string>
+    <string name="channel_alerts_critical_desc">Direct requests and urgent mentions during meetings</string>
+    <string name="channel_alerts_standard_name">Meeting Mentions</string>
+    <string name="channel_alerts_standard_desc">Topic, project, and keyword mention notifications</string>
+    <string name="channel_sync_name">Background Sync</string>
+    <string name="channel_sync_desc">Synchronization status notifications</string>
+</resources>
